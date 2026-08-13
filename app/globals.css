@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+}
+
+a{
+  color: blue;
+}
+
+.page {
+    position: relative;
+    min-height: 2000px;
+    background: white;
+}
+
+.title {
+    position: absolute;
+
+    top: 50px;
+    left: 100px;
+}
+
+.message {
+    position: absolute;
+
+    top: 600px;
+    left: 20%;
+
+    font-size: 14px;
+
+    transform: rotate(-4deg);
+}
